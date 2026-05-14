@@ -1,0 +1,18 @@
+{
+  "name": "rakuten-room-tool",
+  "version": "0.1.0",
+  "description": "楽天ROOMの商品紹介文を作るための初心者向けミニツール",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "keywords": [
+    "rakuten",
+    "room",
+    "affiliate",
+    "text-generator"
+  ],
+  "author": "",
+  "license": "MIT"
+}
